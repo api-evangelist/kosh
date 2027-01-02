@@ -64,23 +64,109 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kosh is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Kosh (operated by Adhikosh Financial Advisory Private Limited, Gurugram, India) is a Y Combinator-backed digital lending company that bills itself as India's first group loan app. It offers blue-collar workers collateral-free, paperwork-free group loans and flexible EMIs through its Android app, with lending provided by RBI-regulated partners such as Narendra Finance Co Pvt Ltd. Kosh does not publish a public developer API, documentation or developer portal on its website.
 
-**Areas:** Company
+**Areas:** Company · Fintech · Lending · Group Loans · Microfinance · India · Consumer Credit
 
 ## Kosh on APIs.io
 
 Everything profiled for Kosh is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kosh/](https://apis.io/providers/kosh/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kosh Domain Security](https://apis.io/security/kosh/kosh-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Kosh Plans Pricing](https://apis.io/plans/kosh/kosh-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Kosh Rate Limits](https://apis.io/rate-limits/kosh/kosh-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://getkosh.com)
+- [Support](https://getkosh.com/contact-us)
+- [Blog](https://getkosh.com/blog)
+- [Terms of service](https://getkosh.com/cybrilla-terms-and-conditions)
+- [Privacy policy](https://getkosh.com/privacy-policy)
+- [GitHub](https://github.com/getkosh)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/kosh/](https://apis.io/providers/kosh/).
+**Kin Score 9.4** — minimal · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 7.0 |
+| Access clarity | 17.0 |
+
+**Agent readiness 3.5** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 9.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kosh/](https://apis.io/providers/kosh/).
 
 ## How this profile is made
 
